@@ -63,17 +63,17 @@
 
 ---
 
-## Study Material — PDF (Google Drive)
+## Study Material — PDF
 
-नोट्स, पूरे हल और प्रश्न बैंक — Unit के हिसाब से, PDF रूप में:
+नोट्स, पूरे हल और प्रश्न बैंक — Unit के हिसाब से, PDF रूप में ([सभी PDF एक पन्ने पर](https://drbgsharma.github.io/notes.html)):
 
 | कक्षा | Unit-wise PDF |
 |---|---|
-| B.Sc. Semester 1 | [Unit 1](https://drive.google.com/drive/folders/1s6FyhzYFXlMCnwfCHY_Ga8BKjAiwbyhr) |
-| B.Sc. Semester 2 | [Unit 1](https://drive.google.com/drive/folders/160keNKGRolAAof5Xq7wyt7lPyPgbftZC) · [Unit 2](https://drive.google.com/drive/folders/1W8YIq55803Pct796IVzU9aD60RgxCIyr) · [Unit 3](https://drive.google.com/drive/folders/1qbcZBFWg5eHmQ7oFdu9Yhis2NuMIi-jC) · [Unit 4](https://drive.google.com/drive/folders/1cBRkZlvvfIJ_2uLt8uOsImWFqRa8GROu) |
-| B.Sc. Semester 4 | [Unit 1](https://drive.google.com/drive/folders/1-_lU3_E2AgITXWK38rY2hf7KF-_uqxiM) · [Unit 2](https://drive.google.com/drive/folders/1F0UL-pC2RlvvwDcevLeULVtLFm3dsIz1) · [Unit 3](https://drive.google.com/drive/folders/1rCYNTIUAm9JArXbOZ_LoBFkSNPkMJyYY) · [Unit 4](https://drive.google.com/drive/folders/1LACIM_G1OzcP-ZB49xsbBntr0gokWnoK) |
-| B.Sc. Semester 6 (Solid State Physics) | [Unit 1](https://drive.google.com/drive/folders/1g9zxQjuvtekpEPyBnOTyjFhmirgOLcu-) · [Unit 2](https://drive.google.com/drive/folders/1H0qjzI4WDcYjZsKmjZrnMw8wLRwQzWNB) · [Unit 3](https://drive.google.com/drive/folders/1TS5fmYbkqM4bUsRS3ueaZ8q-CxjHfkAB) · [Unit 4](https://drive.google.com/drive/folders/18MIZe6OQTERFHllIe9A8k4uhGHtyjvh4) |
-| M.Sc. Semester 4 | [Unit 1](https://drive.google.com/drive/folders/1DK2cdEeu-Q2WJYZadaoYrrX9lurUhOtI) |
+| B.Sc. Semester 1 | [Unit 1](https://drbgsharma.github.io/notes.html#bsc-sem1-u1) |
+| B.Sc. Semester 2 | [Unit 1](https://drbgsharma.github.io/notes.html#bsc-sem2-u1) · [Unit 2](https://drbgsharma.github.io/notes.html#bsc-sem2-u2) · [Unit 3](https://drbgsharma.github.io/notes.html#bsc-sem2-u3) · [Unit 4](https://drbgsharma.github.io/notes.html#bsc-sem2-u4) |
+| B.Sc. Semester 4 | [Unit 1](https://drbgsharma.github.io/notes.html#bsc-sem4-u1) · [Unit 2](https://drbgsharma.github.io/notes.html#bsc-sem4-u2) · [Unit 3](https://drbgsharma.github.io/notes.html#bsc-sem4-u3) · [Unit 4](https://drbgsharma.github.io/notes.html#bsc-sem4-u4) |
+| B.Sc. Semester 6 (Solid State Physics) | [Unit 1](https://drbgsharma.github.io/notes.html#bsc-sem6-u1) · [Unit 2](https://drbgsharma.github.io/notes.html#bsc-sem6-u2) · [Unit 3](https://drbgsharma.github.io/notes.html#bsc-sem6-u3) · [Unit 4](https://drbgsharma.github.io/notes.html#bsc-sem6-u4) |
+| M.Sc. Semester 4 | [Unit 1](https://drbgsharma.github.io/notes.html#msc-sem4-u1) |
 | B.Sc. Semester 3 | [खोलें](https://drive.google.com/drive/folders/15K7SmS3QOcYlOHFMM_UC9tuvWSxJVIK_) |
 | B.Sc. Semester 5 | [खोलें](https://drive.google.com/drive/folders/1wijx0zcBI3DxF9C3fx7CxkIplp4DJHDl) |
 | M.Sc. Semester 1 | [खोलें](https://drive.google.com/drive/folders/1fZvJh9VZMudpxv7AzEYCDvFotgCt45Qk) |
