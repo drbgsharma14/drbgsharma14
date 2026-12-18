@@ -63,21 +63,21 @@
 
 ---
 
-## Study Material (Google Drive)
+## Study Material — PDF (Google Drive)
 
-नोट्स, प्रश्न बैंक और वीडियो — semester के हिसाब से:
+नोट्स, पूरे हल और प्रश्न बैंक — Unit के हिसाब से, PDF रूप में:
 
-| कक्षा | Drive folder |
+| कक्षा | Unit-wise PDF |
 |---|---|
-| B.Sc. Sem 1 | [खोलें](https://drive.google.com/drive/folders/1_7yK5LBeVwfn7CJozXuwt1iJthcsy-fE) |
-| B.Sc. Sem 2 | [खोलें](https://drive.google.com/drive/folders/18uRNvbsjYPZXNkjhDEWVvAbsTKC0u8-H) |
-| B.Sc. Sem 3 | [खोलें](https://drive.google.com/drive/folders/15K7SmS3QOcYlOHFMM_UC9tuvWSxJVIK_) |
-| B.Sc. Sem 4 | [खोलें](https://drive.google.com/drive/folders/165odnFNe3SDPDq_LGNrj-j4pvx-QFH1R) |
-| B.Sc. Sem 5 | [खोलें](https://drive.google.com/drive/folders/1wijx0zcBI3DxF9C3fx7CxkIplp4DJHDl) |
-| B.Sc. Sem 6 | [खोलें](https://drive.google.com/drive/folders/1UTPfj0lV6uiAAzd9gaRVmriX7mmteisu) |
-| M.Sc. Sem 1 | [खोलें](https://drive.google.com/drive/folders/1fZvJh9VZMudpxv7AzEYCDvFotgCt45Qk) |
-| M.Sc. Sem 3 | [खोलें](https://drive.google.com/drive/folders/1Ciexf8YAvHEGRfZWDzi-bfQ3lAHDzT1g) |
-| M.Sc. Sem 4 | [खोलें](https://drive.google.com/drive/folders/1OI0I3wiJA384mY-L2U9n6coefPjZ6Yuz) |
+| B.Sc. Semester 1 | [Unit 1](https://drive.google.com/drive/folders/1s6FyhzYFXlMCnwfCHY_Ga8BKjAiwbyhr) |
+| B.Sc. Semester 2 | [Unit 1](https://drive.google.com/drive/folders/160keNKGRolAAof5Xq7wyt7lPyPgbftZC) · [Unit 2](https://drive.google.com/drive/folders/1W8YIq55803Pct796IVzU9aD60RgxCIyr) · [Unit 3](https://drive.google.com/drive/folders/1qbcZBFWg5eHmQ7oFdu9Yhis2NuMIi-jC) · [Unit 4](https://drive.google.com/drive/folders/1cBRkZlvvfIJ_2uLt8uOsImWFqRa8GROu) |
+| B.Sc. Semester 4 | [Unit 1](https://drive.google.com/drive/folders/1-_lU3_E2AgITXWK38rY2hf7KF-_uqxiM) · [Unit 2](https://drive.google.com/drive/folders/1F0UL-pC2RlvvwDcevLeULVtLFm3dsIz1) · [Unit 3](https://drive.google.com/drive/folders/1rCYNTIUAm9JArXbOZ_LoBFkSNPkMJyYY) · [Unit 4](https://drive.google.com/drive/folders/1LACIM_G1OzcP-ZB49xsbBntr0gokWnoK) |
+| B.Sc. Semester 6 (Solid State Physics) | [Unit 1](https://drive.google.com/drive/folders/1g9zxQjuvtekpEPyBnOTyjFhmirgOLcu-) · [Unit 2](https://drive.google.com/drive/folders/1H0qjzI4WDcYjZsKmjZrnMw8wLRwQzWNB) · [Unit 3](https://drive.google.com/drive/folders/1TS5fmYbkqM4bUsRS3ueaZ8q-CxjHfkAB) · [Unit 4](https://drive.google.com/drive/folders/18MIZe6OQTERFHllIe9A8k4uhGHtyjvh4) |
+| M.Sc. Semester 4 | [Unit 1](https://drive.google.com/drive/folders/1DK2cdEeu-Q2WJYZadaoYrrX9lurUhOtI) |
+| B.Sc. Semester 3 | [खोलें](https://drive.google.com/drive/folders/15K7SmS3QOcYlOHFMM_UC9tuvWSxJVIK_) |
+| B.Sc. Semester 5 | [खोलें](https://drive.google.com/drive/folders/1wijx0zcBI3DxF9C3fx7CxkIplp4DJHDl) |
+| M.Sc. Semester 1 | [खोलें](https://drive.google.com/drive/folders/1fZvJh9VZMudpxv7AzEYCDvFotgCt45Qk) |
+| M.Sc. Semester 3 | [खोलें](https://drive.google.com/drive/folders/1Ciexf8YAvHEGRfZWDzi-bfQ3lAHDzT1g) |
 
 ---
 
